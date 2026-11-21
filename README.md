@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Muhammad%20Abdullah&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20Student%20%C2%B7%20Full%20Stack%20%26%20AI%20Builder&descColor=a78bfa&descSize=20&descAlignY=58&animation=fadeIn)
+![Header Banner](./assets/header.svg)
 
 </div>
 
@@ -278,4 +278,4 @@ Fellowship focused on data structures & algorithms, software engineering practic
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer)
+![Footer](./assets/footer.svg)
