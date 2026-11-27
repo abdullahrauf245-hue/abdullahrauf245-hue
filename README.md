@@ -20,7 +20,7 @@
 ```js
 const abdullah = {
   role        : "Data Science Undergraduate · Frontend Intern",
-  university  : "NUST SEECS, Islamabad · Class of 2029 · Full Merit Scholar",
+  university  : "NUST SEECS, Islamabad · Class of 2029 · ,
   internship  : "Frontend Developer @ ZEMT Innovations (RAG chatbot platform)",
   fellowship  : "Dev Weekends Fellow (DSA + software engineering)",
   currentFocus: ["RAG pipelines", "Computer vision with YOLOv8", "Local LLM tooling"],
