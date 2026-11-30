@@ -2,7 +2,7 @@
 
 ![Header Banner](./assets/header.svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=a78bfa&center=true&vCenter=true&width=650&lines=Data+Science+%40+NUST+SEECS;Frontend+Intern+%40+ZEMT+Innovations;Next.js+%7C+FastAPI+%7C+Supabase;RAG+%7C+Computer+Vision+%7C+Local+LLMs)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=a78bfa&center=true&vCenter=true&width=650&lines=Data+Science+%40+NUST+SEECS;Full+Stack+%2B+AI+Developer;Next.js+%7C+FastAPI+%7C+Supabase;RAG+%7C+Computer+Vision+%7C+Local+LLMs)](https://git.io/typing-svg)
 
 **I build full stack web apps and practical AI tools: RAG chatbots, real-time object detection and fully offline voice assistants.**
 
@@ -19,18 +19,19 @@
 
 ```js
 const abdullah = {
-  role        : "Data Science Undergraduate · Frontend Intern",
-  university  : "NUST SEECS, Islamabad · Class of 2029 · ,
-  internship  : "Frontend Developer @ ZEMT Innovations (RAG chatbot platform)",
+  role        : "Data Science Undergraduate · Full Stack & AI Developer",
+  university  : "NUST SEECS, Islamabad · Class of 2029",
+  experience  : "Ex-Frontend Intern @ ZEMT Innovations (RAG chatbot platform)",
   fellowship  : "Dev Weekends Fellow (DSA + software engineering)",
   currentFocus: ["RAG pipelines", "Computer vision with YOLOv8", "Local LLM tooling"],
-  openTo      : ["Internships", "Open source", "Collabs"],
+  openTo      : ["Internships", "Freelance web projects", "Open source", "Collabs"],
 };
 ```
 
 - 🔭 Shipping the operator dashboard for **IntruX**, an AI home intrusion detection system
 - 🤖 Building **Jarvis 2.0**, a voice assistant that runs 100% offline on my own machine
-- 🎓 Coursework: DSA, Artificial Intelligence, Computer Networks, OOP, Databases, Information Security
+- 🎓 This semester: DSA, Artificial Intelligence, Computer Networks, Probability & Statistics, Information Security
+- ✅ Done before: OOP (Java), Database Systems
 
 ---
 
@@ -157,10 +158,10 @@ Website for a PTC distributorship in Chakwal.
 
 ## { Experience }
 
-| Role | Organization | What I do |
-|:---|:---|:---|
-| **Frontend Development Intern** | ZEMT Innovations | Frontend for a RAG chatbot platform (FastAPI + ChromaDB backend, Groq inference) |
-| **Fellow** | Dev Weekends | DSA, software engineering practice and mentorship |
+| Role | Organization | Period | What I did |
+|:---|:---|:---|:---|
+| **Frontend Development Intern** | ZEMT Innovations | Jun – Aug 2026 | Built the frontend for a RAG chatbot platform (FastAPI + ChromaDB backend, Ollama → Groq inference) |
+| **Fellow** | Dev Weekends | Completed Aug 2026 | DSA, software engineering practice and mentorship |
 
 ## { Certifications }
 
