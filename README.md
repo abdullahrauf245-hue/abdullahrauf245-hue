@@ -37,21 +37,43 @@ const abdullah = {
 
 ## { Tech Stack }
 
-<p align="center">
-  <a href="#"><img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css&perline=7" /></a><br/>
-  <a href="#"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,fastapi,spring,supabase,postgres,mysql,redis&perline=10" /></a><br/>
-  <a href="#"><img src="https://skillicons.dev/icons?i=opencv,git,github,vercel,linux,vscode&perline=6" /></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=yolo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" />
-  <img src="https://img.shields.io/badge/faster--whisper-412991?style=flat-square" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" />
-</p>
+<table align="center">
+<tr>
+<td align="center" width="150"><b>💻 Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css" height="40" /></td>
+</tr>
+<tr>
+<td align="center"><b>🎨 Frontend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" height="40" /><br/>
+<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+<img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>⚙️ Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi,spring" height="40" /></td>
+</tr>
+<tr>
+<td align="center"><b>🗄️ Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,redis" height="40" /></td>
+</tr>
+<tr>
+<td align="center"><b>🤖 AI / ML</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=opencv" height="40" /><br/>
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=yolo&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" />
+<img src="https://img.shields.io/badge/faster--whisper-412991?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>🛠️ Tools & Deploy</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vercel,linux,vscode" height="40" /></td>
+</tr>
+</table>
 
 ---
 
