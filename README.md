@@ -2,7 +2,7 @@
 
 ![Header Banner](./assets/header.svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=a78bfa&center=true&vCenter=true&width=650&lines=Data+Science+%40+NUST+SEECS;Full+Stack+%2B+AI+Developer;Next.js+%7C+FastAPI+%7C+Supabase;RAG+%7C+Computer+Vision+%7C+Local+LLMs)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=a78bfa&center=true&vCenter=true&width=650&lines=Data+Science+%40+NUST+SEECS;1st+Place+%40+CYE+2026+Hackathon;Full+Stack+%2B+AI+Developer;Next.js+%7C+FastAPI+%7C+Supabase;RAG+%7C+Computer+Vision+%7C+Local+LLMs)](https://git.io/typing-svg)
 
 **I build full stack web apps and practical AI tools: RAG chatbots, real-time object detection and fully offline voice assistants.**
 
@@ -28,6 +28,7 @@ const abdullah = {
 };
 ```
 
+- 🏆 Won **1st place** at the **Capital Youth Expo (CYE) 2026 Hackathon** (Innovation Sprint) with **Khabardar**, a house-level flood warning app for Pakistan
 - 🔭 Shipping the operator dashboard for **IntruX**, an AI home intrusion detection system
 - 🤖 Building **Jarvis 2.0**, a voice assistant that runs 100% offline on my own machine
 - 🎓 This semester: DSA, Artificial Intelligence, Computer Networks, Probability & Statistics, Information Security
@@ -80,6 +81,24 @@ const abdullah = {
 ## { Featured Projects }
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🌊 Khabardar (خبردار) · 🏆 1st Place, CYE 2026 Hackathon
+*Flood warnings for your house, not your district · Team Puchkebataya*
+
+Move a pin anywhere in Pakistan and get a 7 day flood risk level (Safe / Watch / Warning / Danger) from live river forecasts, rain ensembles and terrain, plus a voice alert in Urdu, Sindhi, Punjabi or English.
+
+- House level risk for all 44,000 buildings in Nowshera and Dadu, checked against the real 2022 floods
+- Replays the August 2022 floods in a guided demo, plus a PM2.5 smog forecast mode
+- **Stack:** React, Vite, MapLibre GL · Vercel serverless API · Python geo pipeline (geopandas, rasterio) · Open-Meteo GloFAS, Google Open Buildings
+
+[![Live](https://img.shields.io/badge/Live-khabardar--pk.vercel.app-6366f1?style=flat-square&logo=vercel)](https://khabardar-pk.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/abdullahrauf245-hue/sailaab)
+[![Demo](https://img.shields.io/badge/Demo_video-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=EtIw-AQXu_k)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -177,6 +196,13 @@ Website for a PTC distributorship in Chakwal.
 </table>
 
 ---
+
+## { Achievements }
+
+| Achievement | Details |
+|:---|:---|
+| 🏆 **1st Place, CYE 2026 Hackathon** | Innovation Sprint at Capital Youth Expo, Islamabad, with Khabardar (Team Puchkebataya) |
+| 🎓 **Full Merit Scholarship** | NUST SEECS |
 
 ## { Experience }
 
