@@ -225,8 +225,8 @@ Website for a PTC distributorship in Chakwal.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abdullahrauf245-hue&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=f472b6&text_color=ffffff&bg_color=0d1117" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahrauf245-hue&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&title_color=f472b6&text_color=ffffff&bg_color=0d1117" />
+<img height="165" src="./assets/stats.svg" alt="GitHub stats" />
+<img height="165" src="./assets/top-langs.svg" alt="Top languages" />
 
 [![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=abdullahrauf245-hue&theme=tokyonight&hide_border=true&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa)](https://git.io/streak-stats)
 
