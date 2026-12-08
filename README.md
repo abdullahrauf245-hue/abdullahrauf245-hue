@@ -2,7 +2,7 @@
 
 ![Header Banner](./assets/header.svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=a78bfa&center=true&vCenter=true&width=650&lines=Data+Science+%40+NUST+SEECS;1st+Place+%40+CYE+2026+Hackathon;Full+Stack+%2B+AI+Developer;Next.js+%7C+FastAPI+%7C+Supabase;RAG+%7C+Computer+Vision+%7C+Local+LLMs)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=a78bfa&center=true&vCenter=true&width=650&lines=Product+Intern+%40+ImagineArt;Data+Science+%40+NUST+SEECS;1st+Place+%40+CYE+2026+Hackathon;Full+Stack+%2B+AI+Developer;Next.js+%7C+FastAPI+%7C+Supabase;RAG+%7C+Computer+Vision+%7C+Local+LLMs)](https://git.io/typing-svg)
 
 **I build full stack web apps and practical AI tools: RAG chatbots, real-time object detection and fully offline voice assistants.**
 
@@ -19,7 +19,7 @@
 
 ```js
 const abdullah = {
-  role        : "Data Science Undergraduate · Full Stack & AI Developer",
+  role        : "Product Intern @ ImagineArt (Vyro) · Data Science Undergraduate",
   university  : "NUST SEECS, Islamabad · Class of 2029",
   experience  : "Ex-Frontend Intern @ ZEMT Innovations (RAG chatbot platform)",
   fellowship  : "Dev Weekends Fellow (DSA + software engineering)",
@@ -28,6 +28,7 @@ const abdullah = {
 };
 ```
 
+- 💼 Product Intern at **ImagineArt (Vyro)**, half product and half engineering: talking to users and shipping features with Claude Code and AI workflows
 - 🏆 Won **1st place** at the **Capital Youth Expo (CYE) 2026 Hackathon** (Innovation Sprint) with **Khabardar**, a house-level flood warning app for Pakistan
 - 🔭 Shipping the operator dashboard for **IntruX**, an AI home intrusion detection system
 - 🤖 Building **Jarvis 2.0**, a voice assistant that runs 100% offline on my own machine
