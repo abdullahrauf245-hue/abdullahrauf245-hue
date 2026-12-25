@@ -21,7 +21,7 @@
 const abdullah = {
   role        : "Product Intern @ ImagineArt (Vyro) · Data Science Undergraduate",
   university  : "NUST SEECS, Islamabad · Class of 2029",
-  experience  : "Ex-Frontend Intern @ ZEMT Innovations (RAG chatbot platform)",
+  experience  : product intern @imagineart(vyro), Ex-Frontend Intern @ ZEMT Innovations,
   fellowship  : "Dev Weekends Fellow (DSA + software engineering)",
   currentFocus: ["RAG pipelines", "Computer vision with YOLOv8", "Local LLM tooling"],
   openTo      : ["Internships", "Freelance web projects", "Open source", "Collabs"],
